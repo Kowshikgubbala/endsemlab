@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Student Registration</h3>
+
+<!-- Step 1 -->
+<details id="step1" open>
+  <summary>Step 1: Enter Name</summary>
+  
+  <label>Name:</label>
+  <input type="text"><br><br>
+
+  <!-- Next button -->
+  <button onclick="
+    document.getElementById('step1').removeAttribute('open');
+    document.getElementById('step2').setAttribute('open','true');
+  ">Next</button>
+
+</details>
+
+
+<!-- Step 2 -->
+<details id="step2">
+  <summary>Step 2: Enter Email</summary>
+  
+  <label>Email:</label>
+  <input type="email"><br><br>
+
+  <!-- Back button -->
+  <button onclick="
+    document.getElementById('step2').removeAttribute('open');
+    document.getElementById('step1').setAttribute('open','true');
+  ">Back</button>
+
+</details>
+
+</body>
+</html>
